@@ -6,6 +6,10 @@ Input is welcome by all and these pages are meant to be a starting point for fea
 
 _Please note I am not an expert in this work, but with the community's input we, "as a team" can define first-class radios pushing the hobby into a new era._
 
+Contact
+
+- To get in touch, please create a new discussion question and we will be alerted. Additionally, if you wish to contact me directly, please reach out via my QRZ contact info.
+
 ## Topics
 
 _Please note this is an ever-growing list of topics that I would like to have conversations around and further define. This is by no means exhaustive._
@@ -42,9 +46,21 @@ _Please note this is an ever-growing list of topics that I would like to have co
 - Reception
 - Transmission
 - Upgrades
+- Network Discoverability
+- Antenna Connectivity
+- USB
+- Power
+- RS232
+- Remote Operation
 
 **Mode Support**
 
 - Voice (SSB, AM, FM ...)
 - Data (Packet)
 - Visual (SSTV)
+
+Additional Topics
+
+- Logging Software Integration
+- Power Users (Administration)
+- Physical Ratings (IPXX)
