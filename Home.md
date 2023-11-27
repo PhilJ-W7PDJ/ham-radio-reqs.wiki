@@ -12,23 +12,22 @@ _Please note I am not an expert in this work, but with the community's input we,
 _Please note this is an ever-growing list of topics that I would like to have conversations around and further define. This is by no means exhaustive._
 
 
-* User Personas
+### User Personas
 
 ### Product Topics
 * User Experience
 ** Accessibility
-*** Assistive Devices
-**** Switch Control
-*** Fonts
-*** Sounds
-*** Visual Aids
-**** Contrast
+** Assistive Devices
+** Fonts
+** Sounds
+** Visual Aids
+** Contrast
+** Buttons
 
 * Connectivity
 ** Wired
 ** Wi-Fi
 ** Bluetooth
-** Mesh?
 * Reception
 * Transmission
 * Upgrades
