@@ -6,6 +6,7 @@ Input is welcome by all and these pages are meant to be a starting point for fea
 
 _Please note I am not an expert in this work, but with the community's input we, "as a team" can define first-class radios pushing the hobby into a new era._
 
+
 ## Topics
 
 _Please note this is an ever-growing list of topics that I would like to have conversations around and further define. This is by no means exhaustive._
