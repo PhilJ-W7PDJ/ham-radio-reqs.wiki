@@ -11,7 +11,7 @@ _Please note I am not an expert in this work, but with the community's input we,
 
 _Please note this is an ever-growing list of topics that I would like to have conversations around and further define. This is by no means exhaustive._
 
-##
+
 * User Personas
 
 ### Product Topics
