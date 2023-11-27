@@ -1,4 +1,5 @@
 # Welcome to the HAM Radio Requirements Project.
+![](https://raw.githubusercontent.com/wiki/PhilJ-W7PDJ/ham-radio-reqs/Images/HRReqs%20Logo%400.5x.png)
 
 This is an open initiative to document the core functionality needed by various types of modern Amateur Radio Operators. As a General Class holder, I am continually let down by the features released by companies in new radios. This project's aim is to provide a public body of work for companies to use as a baseline of functionality so that we as a community can have our voice heard en masse and push the hobby forward.
 
