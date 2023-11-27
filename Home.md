@@ -13,22 +13,34 @@ _Please note this is an ever-growing list of topics that I would like to have co
 
 
 ### User Personas
+* New HAM
+* Digital Mode Junky
+* Outdoorsy Activator (SOTA / POTA)
+* Going Portable & Small (QRP and then some)
+* Hunter
+* Builder (Radios / Antennas)
+* Prepper (SHTF & Targeted Communications)
+* Emergency Support
 
-### Product Topics
-* User Experience
-** Accessibility
-** Assistive Devices
-** Fonts
-** Sounds
-** Visual Aids
-** Contrast
-** Buttons
+## Product Topics
+### User Experience
+Accessibility
+* Assistive Devices
+* Fonts
+* Sounds
+* Visual Aids
+* Contrast
+* Buttons
 
-* Connectivity
-** Wired
-** Wi-Fi
-** Bluetooth
+### Connectivity
+* Wired
+* Wi-Fi
+* Bluetooth
 * Reception
 * Transmission
 * Upgrades
-* 
+
+### Mode Support
+* Voice (SSB, AM, FM ...)
+* Data (Packet)
+* Visual (SSTV)
