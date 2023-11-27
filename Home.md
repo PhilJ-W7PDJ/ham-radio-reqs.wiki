@@ -23,8 +23,10 @@ _Please note this is an ever-growing list of topics that I would like to have co
 * Emergency Support
 
 ## Product Topics
+
 ### User Experience
-Accessibility
+
+**Accessibility**
 * Assistive Devices
 * Fonts
 * Sounds
@@ -32,7 +34,8 @@ Accessibility
 * Contrast
 * Buttons
 
-### Connectivity
+
+**Connectivity**
 * Wired
 * Wi-Fi
 * Bluetooth
@@ -40,7 +43,7 @@ Accessibility
 * Transmission
 * Upgrades
 
-### Mode Support
+**Mode Support**
 * Voice (SSB, AM, FM ...)
 * Data (Packet)
 * Visual (SSTV)
