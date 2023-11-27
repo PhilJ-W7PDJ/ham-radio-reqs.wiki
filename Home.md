@@ -58,9 +58,12 @@ _Please note this is an ever-growing list of topics that I would like to have co
 - Voice (SSB, AM, FM ...)
 - Data (Packet)
 - Visual (SSTV)
+- Full Duplex
+- Crossband Repeat
 
 Additional Topics
 
 - Logging Software Integration
 - Power Users (Administration)
 - Physical Ratings (IPXX)
+- API for Radio Control & SDK's for platforms
